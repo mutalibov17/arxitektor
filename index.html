@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA — Premium Digital & Architecture Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons (Ikonkalar uchun) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AURA<span>.</span></a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="active">Asosiy</a>
+                <a href="#services">Xizmatlar</a>
+                <a href="#projects">Loyihalar</a>
+                <a href="#about">Biz haqimizda</a>
+                <a href="#contact" class="nav-btn-mobile">Bog'lanish</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn-primary">Loyiha boshlash</a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO CAROUSEL -->
+    <section class="hero-carousel" id="home">
+        <div class="slides-container" id="slidesContainer">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <span class="badge">PREMIUM ARXITEKTURA</span>
+                    <h1>Kelajak makonlarini <br><i>san'at darajasida</i> yaratamiz</h1>
+                    <p>Minimalizm, hashamat va yuqori texnologiyalar uyg'unligidagi eksklyuziv dizayn yechimlari.</p>
+                    <div class="slide-btns">
+                        <a href="#projects" class="btn-gold">Loyihalarni ko'rish</a>
+                        <a href="#services" class="btn-glass">Batafsil ma'lumot</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1920&q=80');">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <span class="badge">INTERYER DIZAYN</span>
+                    <h1>Har bir detalda <br><i>mukammallik</i> nafasi</h1>
+                    <p>Sizning didingiz va turmush tarzingizga moslashtirilgan individual interyer loyihalari.</p>
+                    <div class="slide-btns">
+                        <a href="#projects" class="btn-gold">Galereyaga o'tish</a>
+                        <a href="#contact" class="btn-glass">Konsultatsiya olish</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80');">
+                <div class="overlay"></div>
+                <div class="slide-content">
+                    <span class="badge">EKSKLYUZIV VILLALAR</span>
+                    <h1>Tabiat va zamonaviy <br><i>estetika</i> birlashuvi</h1>
+                    <p>Dunyo standartlariga javob beruvchi ekologik toza va energiya tejamkor binolar.</p>
+                    <div class="slide-btns">
+                        <a href="#contact" class="btn-gold">Buyurtma berish</a>
+                        <a href="#about" class="btn-glass">Kompaniya haqida</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-btn prev" id="prevBtn"><i class='bx bx-chevron-left'></i></button>
+        <button class="carousel-btn next" id="nextBtn"><i class='bx bx-chevron-right'></i></button>
+
+        <!-- Carousel Indicators -->
+        <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- STATS / TRUST BAR -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>12+</h3>
+                <p>Yillik tajriba</p>
+            </div>
+            <div class="stat-item">
+                <h3>240+</h3>
+                <p>Muvaffaqiyatli loyihalar</p>
+            </div>
+            <div class="stat-item">
+                <h3>18</h3>
+                <p>Xalqaro mukofotlar</p>
+            </div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>Mijozlar mamnuniyati</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">BIZNING YO'NALISHLAR</span>
+                <h2>Premium Xizmatlarimiz</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class='bx bx-building-house'></i></div>
+                    <h3>Arxitektura Loyihalash</h3>
+                    <p>Turar-joy majmualari, biznes markazlar va xususiy villalarning 3D konsepsiyasi va chizmalari.</p>
+                    <a href="#contact" class="read-more">Batafsil <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class='bx bx-palette'></i></div>
+                    <h3>Interyer va Eksteryer</h3>
+                    <p>Zamonaviy minimalizm, neoklassika va loft uslublarida mukammal ichki va tashqi dizayn.</p>
+                    <a href="#contact" class="read-more">Batafsil <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class='bx bx-crown'></i></div>
+                    <h3>Autorlik Nazorati</h3>
+                    <p>Qurilish va ta'mirlash jarayonining har bir bosqichini loyiha asosida qat'iy nazorat qilish.</p>
+                    <a href="#contact" class="read-more">Batafsil <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS GALLERY -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">PORTFOLIO</span>
+                <h2>Tanlangan Loyihalar</h2>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Villa Obsidian">
+                    <div class="project-info">
+                        <span>Toshkent, O'zbekiston</span>
+                        <h4>Villa Obsidian</h4>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80" alt="Skyline Penthouse">
+                    <div class="project-info">
+                        <span>Dubay, BAA</span>
+                        <h4>Skyline Penthouse</h4>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Aura Residence">
+                    <div class="project-info">
+                        <span>Samarqand, O'zbekiston</span>
+                        <h4>Aura Residence</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+        <div class="container contact-wrapper">
+            <div class="contact-text">
+                <span class="subtitle">ALOQA</span>
+                <h2>Orzuingizdagi loyihani birga quramiz</h2>
+                <p>Ma'lumotlaringizni qoldiring, mutaxassislarimiz 30 daqiqa ichida siz bilan bog'lanib, bepul konsultatsiya berishadi.</p>
+                <div class="contact-details">
+                    <div><i class='bx bx-phone'></i> +998 (90) 123-45-67</div>
+                    <div><i class='bx bx-envelope'></i> info@aurastudio.uz</div>
+                    <div><i class='bx bx-map'></i> Toshkent sh., Amir Temur shoh ko'chasi, 108</div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="userName" placeholder="Ismingiz" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="userPhone" placeholder="Telefon raqamingiz (+998...)" required>
+                </div>
+                <div class="input-group">
+                    <textarea rows="4" id="userMessage" placeholder="Loyiha haqida qisqacha..."></textarea>
+                </div>
+                <button type="submit" class="btn-gold full-width">Ariza yuborish</button>
+                <p id="formStatus" class="form-status"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <a href="#" class="logo">AURA<span>.</span></a>
+            <p>© 2026 AURA Studio. Barcha huquqlar himoyalangan.</p>
+            <div class="socials">
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-telegram'></i></a>
+                <a href="#"><i class='bx bxl-behance'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
